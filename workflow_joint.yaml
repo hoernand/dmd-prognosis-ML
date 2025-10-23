@@ -1,0 +1,12 @@
+  - name: train_joint
+    task: shell
+    depends_on: [clean]
+    params:
+      cmd: >
+        python src/train_joint_model.py
+        --data data/interim/clean.parquet
+        --ordinal-outcomes NSAA PUL
+        --out artifacts/model_joint.nc
+        --metrics artifacts/metrics_joint.json
+        --spline-df 6 --spline-degree 3
+        --draws 1000 --tune 1000 --seed 42

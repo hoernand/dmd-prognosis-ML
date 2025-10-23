@@ -1,0 +1,10 @@
+.venv/
+app_streamlit/.venv/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
+.env
+.ipynb_checkpoints/
+artifacts/
+data/
